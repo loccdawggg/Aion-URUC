@@ -1,0 +1,45 @@
+# SAGE-AION Requirements
+
+# Consciousness-Guided Molecular Discovery System
+
+# Core dependencies
+
+numpy>=1.20.0
+
+# Optional: For real molecular generation (uncomment when ready)
+
+# rdkit>=2022.9.1
+
+# deepchem>=2.7.0
+
+# Optional: For ML-based ADMET prediction (uncomment when ready)
+
+# chemprop>=1.5.0
+
+# torch>=1.12.0
+
+# Optional: For docking (uncomment when ready)
+
+# autodock-vina>=1.2.0
+
+# Optional: For visualization in notebooks
+
+# matplotlib>=3.5.0
+
+# seaborn>=0.12.0
+
+# Optional: For web API (if deploying)
+
+# fastapi>=0.95.0
+
+# uvicorn>=0.21.0
+
+# pydantic>=1.10.0
+
+# Development dependencies
+
+# pytest>=7.2.0
+
+# black>=23.0.0
+
+# flake8>=6.0.0
